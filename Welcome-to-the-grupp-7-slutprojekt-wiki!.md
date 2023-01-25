@@ -7,4 +7,4 @@
 
 ***
 
-### Contributions from other group members:
+### Contributions from other groups/group members:
