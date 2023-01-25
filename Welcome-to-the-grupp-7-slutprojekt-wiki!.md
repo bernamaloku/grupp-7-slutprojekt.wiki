@@ -6,3 +6,5 @@
 * Nermin (HTML)
 
 ***
+
+### Contributions from other group members:
