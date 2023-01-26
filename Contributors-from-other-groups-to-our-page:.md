@@ -1,13 +1,6 @@
-### Group members: 
+**_First of we want to thank all of you that contributed to our project with your features! It's been a blast to work with you. And to the ones that we had to close the pull requests, it wasn't anything personal, we just had to pick some! Maybe there'll be a next time._**
 
-* Berna (PL & CSS)
-* Kyung Mi (JS)
-* Zipeng (JS)
-* Nermin (HTML)
 
-***
-
-### Contributions from other groups/group members:
 * Color gradience background when messages are submitted by Louise 
 
 **CSS**
