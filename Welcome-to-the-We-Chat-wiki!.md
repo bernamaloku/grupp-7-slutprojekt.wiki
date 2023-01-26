@@ -8,8 +8,9 @@
 ***
 
 ### Contributions from other groups/group members:
-
 * Color gradience background when messages are submitted by Louise 
+
+**CSS**
 
 ```css
 .item_row {
@@ -19,6 +20,7 @@
 
 * Hover effect on input buttons by Signe
 
+**CSS**
 ```css
 #insert:hover, #remove:hover{
   background-color: transparent;
@@ -29,6 +31,7 @@
 
 * Added sound to input buttons by Ignacio
 
+**JavaScript**
 ```js
 const insertSound = new Audio('https://www.fesliyanstudios.com/play-mp3/5269');
 const removeSound = new Audio('https://www.fesliyanstudios.com/play-mp3/6481');
