@@ -1,7 +1,7 @@
 **_First of we want to thank all of you that contributed to our project with your features! It's been a blast to work with you. And to the ones that we had to close the pull requests, it wasn't anything personal, we just had to pick some! Maybe there'll be a next time._**
 
 
-* Color gradience background when messages are submitted by **Louise**
+##  Color gradience background when messages are submitted by **Louise**
 
 **CSS**
 
@@ -11,7 +11,7 @@
 }
 ```
 
-* Hover effect on input buttons by **Signe**
+##  Hover effect on input buttons by **Signe**
 
 **CSS**
 ```css
@@ -22,7 +22,7 @@
 }
 ```
 
-* Added sound to input buttons by **Ignacio**
+##  Added sound to input buttons by **Ignacio**
 
 **JavaScript**
 ```js
