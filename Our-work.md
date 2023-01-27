@@ -1,10 +1,18 @@
+
 ### We Chat
 
 This is a chat room forum where people can go in and message with eachother. You get the option to write a username of your choice and can delete the messages you have sent. 
 
 
 ***
+### Group memebers:
+* Berna (PL & CSS)
+* Kyung Mi (JS & Firebase)
+* Zipeng (JS & CSS)
+* Nermin (HTML)
 
+
+***
 
 ## Our contribution to this project
 
